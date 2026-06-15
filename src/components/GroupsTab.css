@@ -1,0 +1,106 @@
+.groups-tab { display: flex; flex-direction: column; gap: 12px; }
+
+.group-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 12px;
+}
+
+.group-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s;
+}
+
+.group-card:hover { box-shadow: var(--shadow-md); }
+
+.group-card h3 {
+  background: var(--bg-surface-3);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 14px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.standings-table thead tr {
+  background: var(--bg-surface-2);
+}
+
+.standings-table th {
+  padding: 7px 8px;
+  text-align: center;
+  font-size: 0.67rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.standings-table th:nth-child(2) { text-align: left; padding-left: 12px; }
+
+.standings-table tbody tr {
+  border-top: 1px solid var(--border);
+  transition: background 0.15s;
+}
+
+.standings-table tbody tr:hover { background: var(--bg-surface-2); }
+
+.standings-table tbody tr:nth-child(-n+2) td:first-child {
+  position: relative;
+}
+
+.standings-table tbody tr:nth-child(1) {
+  border-left: 3px solid var(--accent);
+}
+.standings-table tbody tr:nth-child(2) {
+  border-left: 3px solid var(--green);
+}
+
+.standings-table td {
+  padding: 8px;
+  text-align: center;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.standings-table td:nth-child(2) { text-align: left; padding-left: 12px; }
+
+.standings-table .pts {
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.team-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.team-cell img {
+  width: 20px;
+  height: 14px;
+  border-radius: 2px;
+  object-fit: cover;
+  flex-shrink: 0;
+  box-shadow: var(--shadow-sm);
+}
+
+@media (max-width: 600px) {
+  .group-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,1005 @@
+{
+  "updated": "2026-06-15T12:05:47.808569",
+  "matches": [
+    {
+      "d": "2026-06-12",
+      "t": "02:00",
+      "g": "A",
+      "h": "Mexico",
+      "a": "South Africa",
+      "v": "Estadio Banorte",
+      "sc": "2-0",
+      "st": "ft"
+    },
+    {
+      "d": "2026-06-12",
+      "t": "09:00",
+      "g": "A",
+      "h": "South Korea",
+      "a": "Czechia",
+      "v": "Estadio Akron",
+      "sc": "2-1",
+      "st": "ft"
+    },
+    {
+      "d": "2026-06-13",
+      "t": "02:00",
+      "g": "B",
+      "h": "Canada",
+      "a": "Bosnia-Herzegovina",
+      "v": "BMO Field",
+      "sc": "1-1",
+      "st": "ft"
+    },
+    {
+      "d": "2026-06-13",
+      "t": "08:00",
+      "g": "D",
+      "h": "United States",
+      "a": "Paraguay",
+      "v": "SoFi Stadium",
+      "sc": "4-1",
+      "st": "ft"
+    },
+    {
+      "d": "2026-06-14",
+      "t": "02:00",
+      "g": "B",
+      "h": "Qatar",
+      "a": "Switzerland",
+      "v": "Levi's Stadium",
+      "sc": "1-1",
+      "st": "ft"
+    },
+    {
+      "d": "2026-06-14",
+      "t": "05:00",
+      "g": "C",
+      "h": "Brazil",
+      "a": "Morocco",
+      "v": "MetLife Stadium",
+      "sc": "1-1",
+      "st": "ft"
+    },
+    {
+      "d": "2026-06-14",
+      "t": "08:00",
+      "g": "C",
+      "h": "Haiti",
+      "a": "Scotland",
+      "v": "Gillette Stadium",
+      "sc": "0-1",
+      "st": "ft"
+    },
+    {
+      "d": "2026-06-14",
+      "t": "11:00",
+      "g": "D",
+      "h": "Australia",
+      "a": "Türkiye",
+      "v": "BC Place",
+      "sc": "2-0",
+      "st": "ft"
+    },
+    {
+      "d": "2026-06-15",
+      "t": "00:00",
+      "g": "E",
+      "h": "Germany",
+      "a": "Curaçao",
+      "v": "NRG Stadium",
+      "sc": "7-1",
+      "st": "ft"
+    },
+    {
+      "d": "2026-06-15",
+      "t": "03:00",
+      "g": "F",
+      "h": "Netherlands",
+      "a": "Japan",
+      "v": "AT&T Stadium",
+      "sc": "2-2",
+      "st": "ft"
+    },
+    {
+      "d": "2026-06-15",
+      "t": "06:00",
+      "g": "E",
+      "h": "Ivory Coast",
+      "a": "Ecuador",
+      "v": "Lincoln Financial Field",
+      "sc": "1-0",
+      "st": "ft"
+    },
+    {
+      "d": "2026-06-15",
+      "t": "09:00",
+      "g": "F",
+      "h": "Sweden",
+      "a": "Tunisia",
+      "v": "Estadio BBVA",
+      "sc": "5-1",
+      "st": "ft"
+    },
+    {
+      "d": "2026-06-15",
+      "t": "23:00",
+      "g": "H",
+      "h": "Spain",
+      "a": "Cape Verde",
+      "v": "Mercedes-Benz Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-16",
+      "t": "02:00",
+      "g": "G",
+      "h": "Belgium",
+      "a": "Egypt",
+      "v": "Lumen Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-16",
+      "t": "05:00",
+      "g": "H",
+      "h": "Saudi Arabia",
+      "a": "Uruguay",
+      "v": "Hard Rock Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-16",
+      "t": "08:00",
+      "g": "G",
+      "h": "Iran",
+      "a": "New Zealand",
+      "v": "SoFi Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-17",
+      "t": "02:00",
+      "g": "I",
+      "h": "France",
+      "a": "Senegal",
+      "v": "MetLife Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-17",
+      "t": "05:00",
+      "g": "I",
+      "h": "Iraq",
+      "a": "Norway",
+      "v": "Gillette Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-17",
+      "t": "08:00",
+      "g": "J",
+      "h": "Argentina",
+      "a": "Algeria",
+      "v": "GEHA Field at Arrowhead Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-17",
+      "t": "11:00",
+      "g": "J",
+      "h": "Austria",
+      "a": "Jordan",
+      "v": "Levi's Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-18",
+      "t": "00:00",
+      "g": "K",
+      "h": "Portugal",
+      "a": "Congo DR",
+      "v": "NRG Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-18",
+      "t": "03:00",
+      "g": "L",
+      "h": "England",
+      "a": "Croatia",
+      "v": "AT&T Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-18",
+      "t": "06:00",
+      "g": "L",
+      "h": "Ghana",
+      "a": "Panama",
+      "v": "BMO Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-18",
+      "t": "09:00",
+      "g": "K",
+      "h": "Uzbekistan",
+      "a": "Colombia",
+      "v": "Estadio Banorte",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-18",
+      "t": "23:00",
+      "g": "A",
+      "h": "Czechia",
+      "a": "South Africa",
+      "v": "Mercedes-Benz Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-19",
+      "t": "02:00",
+      "g": "B",
+      "h": "Switzerland",
+      "a": "Bosnia-Herzegovina",
+      "v": "SoFi Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-19",
+      "t": "05:00",
+      "g": "B",
+      "h": "Canada",
+      "a": "Qatar",
+      "v": "BC Place",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-19",
+      "t": "08:00",
+      "g": "A",
+      "h": "Mexico",
+      "a": "South Korea",
+      "v": "Estadio Akron",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-20",
+      "t": "02:00",
+      "g": "D",
+      "h": "United States",
+      "a": "Australia",
+      "v": "Lumen Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-20",
+      "t": "05:00",
+      "g": "C",
+      "h": "Scotland",
+      "a": "Morocco",
+      "v": "Gillette Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-20",
+      "t": "07:30",
+      "g": "C",
+      "h": "Brazil",
+      "a": "Haiti",
+      "v": "Lincoln Financial Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-20",
+      "t": "10:00",
+      "g": "D",
+      "h": "Türkiye",
+      "a": "Paraguay",
+      "v": "Levi's Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-21",
+      "t": "00:00",
+      "g": "F",
+      "h": "Netherlands",
+      "a": "Sweden",
+      "v": "NRG Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-21",
+      "t": "03:00",
+      "g": "E",
+      "h": "Germany",
+      "a": "Ivory Coast",
+      "v": "BMO Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-21",
+      "t": "07:00",
+      "g": "E",
+      "h": "Ecuador",
+      "a": "Curaçao",
+      "v": "GEHA Field at Arrowhead Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-21",
+      "t": "11:00",
+      "g": "F",
+      "h": "Tunisia",
+      "a": "Japan",
+      "v": "Estadio BBVA",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-21",
+      "t": "23:00",
+      "g": "H",
+      "h": "Spain",
+      "a": "Saudi Arabia",
+      "v": "Mercedes-Benz Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-22",
+      "t": "02:00",
+      "g": "G",
+      "h": "Belgium",
+      "a": "Iran",
+      "v": "SoFi Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-22",
+      "t": "05:00",
+      "g": "H",
+      "h": "Uruguay",
+      "a": "Cape Verde",
+      "v": "Hard Rock Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-22",
+      "t": "08:00",
+      "g": "G",
+      "h": "New Zealand",
+      "a": "Egypt",
+      "v": "BC Place",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-23",
+      "t": "00:00",
+      "g": "J",
+      "h": "Argentina",
+      "a": "Austria",
+      "v": "AT&T Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-23",
+      "t": "04:00",
+      "g": "I",
+      "h": "France",
+      "a": "Iraq",
+      "v": "Lincoln Financial Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-23",
+      "t": "07:00",
+      "g": "I",
+      "h": "Norway",
+      "a": "Senegal",
+      "v": "MetLife Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-23",
+      "t": "10:00",
+      "g": "J",
+      "h": "Jordan",
+      "a": "Algeria",
+      "v": "Levi's Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-24",
+      "t": "00:00",
+      "g": "K",
+      "h": "Portugal",
+      "a": "Uzbekistan",
+      "v": "NRG Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-24",
+      "t": "03:00",
+      "g": "L",
+      "h": "England",
+      "a": "Ghana",
+      "v": "Gillette Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-24",
+      "t": "06:00",
+      "g": "L",
+      "h": "Panama",
+      "a": "Croatia",
+      "v": "BMO Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-24",
+      "t": "09:00",
+      "g": "K",
+      "h": "Colombia",
+      "a": "Congo DR",
+      "v": "Estadio Akron",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-25",
+      "t": "02:00",
+      "g": "B",
+      "h": "Bosnia-Herzegovina",
+      "a": "Qatar",
+      "v": "Lumen Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-25",
+      "t": "02:00",
+      "g": "B",
+      "h": "Switzerland",
+      "a": "Canada",
+      "v": "BC Place",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-25",
+      "t": "05:00",
+      "g": "C",
+      "h": "Morocco",
+      "a": "Haiti",
+      "v": "Mercedes-Benz Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-25",
+      "t": "05:00",
+      "g": "C",
+      "h": "Scotland",
+      "a": "Brazil",
+      "v": "Hard Rock Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-25",
+      "t": "08:00",
+      "g": "A",
+      "h": "Czechia",
+      "a": "Mexico",
+      "v": "Estadio Banorte",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-25",
+      "t": "08:00",
+      "g": "A",
+      "h": "South Africa",
+      "a": "South Korea",
+      "v": "Estadio BBVA",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-26",
+      "t": "03:00",
+      "g": "E",
+      "h": "Curaçao",
+      "a": "Ivory Coast",
+      "v": "Lincoln Financial Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-26",
+      "t": "03:00",
+      "g": "E",
+      "h": "Ecuador",
+      "a": "Germany",
+      "v": "MetLife Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-26",
+      "t": "06:00",
+      "g": "F",
+      "h": "Japan",
+      "a": "Sweden",
+      "v": "AT&T Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-26",
+      "t": "06:00",
+      "g": "F",
+      "h": "Tunisia",
+      "a": "Netherlands",
+      "v": "GEHA Field at Arrowhead Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-26",
+      "t": "09:00",
+      "g": "D",
+      "h": "Paraguay",
+      "a": "Australia",
+      "v": "Levi's Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-26",
+      "t": "09:00",
+      "g": "D",
+      "h": "Türkiye",
+      "a": "United States",
+      "v": "SoFi Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-27",
+      "t": "02:00",
+      "g": "I",
+      "h": "Norway",
+      "a": "France",
+      "v": "Gillette Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-27",
+      "t": "02:00",
+      "g": "I",
+      "h": "Senegal",
+      "a": "Iraq",
+      "v": "BMO Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-27",
+      "t": "07:00",
+      "g": "H",
+      "h": "Cape Verde",
+      "a": "Saudi Arabia",
+      "v": "NRG Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-27",
+      "t": "07:00",
+      "g": "H",
+      "h": "Uruguay",
+      "a": "Spain",
+      "v": "Estadio Akron",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-27",
+      "t": "10:00",
+      "g": "G",
+      "h": "Egypt",
+      "a": "Iran",
+      "v": "Lumen Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-27",
+      "t": "10:00",
+      "g": "G",
+      "h": "New Zealand",
+      "a": "Belgium",
+      "v": "BC Place",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-28",
+      "t": "04:00",
+      "g": "L",
+      "h": "Croatia",
+      "a": "Ghana",
+      "v": "Lincoln Financial Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-28",
+      "t": "04:00",
+      "g": "L",
+      "h": "Panama",
+      "a": "England",
+      "v": "MetLife Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-28",
+      "t": "06:30",
+      "g": "K",
+      "h": "Colombia",
+      "a": "Portugal",
+      "v": "Hard Rock Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-28",
+      "t": "06:30",
+      "g": "K",
+      "h": "Congo DR",
+      "a": "Uzbekistan",
+      "v": "Mercedes-Benz Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-28",
+      "t": "09:00",
+      "g": "J",
+      "h": "Algeria",
+      "a": "Austria",
+      "v": "GEHA Field at Arrowhead Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-28",
+      "t": "09:00",
+      "g": "J",
+      "h": "Jordan",
+      "a": "Argentina",
+      "v": "AT&T Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-29",
+      "t": "02:00",
+      "g": "?",
+      "h": "Group A 2nd Place",
+      "a": "Group B 2nd Place",
+      "v": "SoFi Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-30",
+      "t": "00:00",
+      "g": "?",
+      "h": "Group C Winner",
+      "a": "Group F 2nd Place",
+      "v": "NRG Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-30",
+      "t": "03:30",
+      "g": "?",
+      "h": "Group E Winner",
+      "a": "Third Place Group A/B/C/D/F",
+      "v": "Gillette Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-06-30",
+      "t": "08:00",
+      "g": "?",
+      "h": "Group F Winner",
+      "a": "Group C 2nd Place",
+      "v": "Estadio BBVA",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-01",
+      "t": "00:00",
+      "g": "?",
+      "h": "Group E 2nd Place",
+      "a": "Group I 2nd Place",
+      "v": "AT&T Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-01",
+      "t": "04:00",
+      "g": "?",
+      "h": "Group I Winner",
+      "a": "Third Place Group C/D/F/G/H",
+      "v": "MetLife Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-01",
+      "t": "08:00",
+      "g": "?",
+      "h": "Group A Winner",
+      "a": "Third Place Group C/E/F/H/I",
+      "v": "Estadio Banorte",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-01",
+      "t": "23:00",
+      "g": "?",
+      "h": "Group L Winner",
+      "a": "Third Place Group E/H/I/J/K",
+      "v": "Mercedes-Benz Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-02",
+      "t": "03:00",
+      "g": "?",
+      "h": "Group G Winner",
+      "a": "Third Place Group A/E/H/I/J",
+      "v": "Lumen Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-02",
+      "t": "07:00",
+      "g": "?",
+      "h": "Group D Winner",
+      "a": "Third Place Group B/E/F/I/J",
+      "v": "Levi's Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-03",
+      "t": "02:00",
+      "g": "?",
+      "h": "Group H Winner",
+      "a": "Group J 2nd Place",
+      "v": "SoFi Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-03",
+      "t": "06:00",
+      "g": "?",
+      "h": "Group K 2nd Place",
+      "a": "Group L 2nd Place",
+      "v": "BMO Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-03",
+      "t": "10:00",
+      "g": "?",
+      "h": "Group B Winner",
+      "a": "Third Place Group E/F/G/I/J",
+      "v": "BC Place",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-04",
+      "t": "01:00",
+      "g": "?",
+      "h": "Group D 2nd Place",
+      "a": "Group G 2nd Place",
+      "v": "AT&T Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-04",
+      "t": "05:00",
+      "g": "?",
+      "h": "Group J Winner",
+      "a": "Group H 2nd Place",
+      "v": "Hard Rock Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-04",
+      "t": "08:30",
+      "g": "?",
+      "h": "Group K Winner",
+      "a": "Third Place Group D/E/I/J/L",
+      "v": "GEHA Field at Arrowhead Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-05",
+      "t": "00:00",
+      "g": "?",
+      "h": "Round of 32 1 Winner",
+      "a": "Round of 32 3 Winner",
+      "v": "NRG Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-05",
+      "t": "04:00",
+      "g": "?",
+      "h": "Round of 32 2 Winner",
+      "a": "Round of 32 5 Winner",
+      "v": "Lincoln Financial Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-06",
+      "t": "03:00",
+      "g": "?",
+      "h": "Round of 32 4 Winner",
+      "a": "Round of 32 6 Winner",
+      "v": "MetLife Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-06",
+      "t": "07:00",
+      "g": "?",
+      "h": "Round of 32 7 Winner",
+      "a": "Round of 32 8 Winner",
+      "v": "Estadio Banorte",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-07",
+      "t": "02:00",
+      "g": "?",
+      "h": "Round of 32 11 Winner",
+      "a": "Round of 32 12 Winner",
+      "v": "AT&T Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-07",
+      "t": "07:00",
+      "g": "?",
+      "h": "Round of 32 9 Winner",
+      "a": "Round of 32 10 Winner",
+      "v": "Lumen Field",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-07",
+      "t": "23:00",
+      "g": "?",
+      "h": "Round of 32 14 Winner",
+      "a": "Round of 32 16 Winner",
+      "v": "Mercedes-Benz Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-08",
+      "t": "03:00",
+      "g": "?",
+      "h": "Round of 32 13 Winner",
+      "a": "Round of 32 15 Winner",
+      "v": "BC Place",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-10",
+      "t": "03:00",
+      "g": "?",
+      "h": "Round of 16 1 Winner",
+      "a": "Round of 16 2 Winner",
+      "v": "Gillette Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-11",
+      "t": "02:00",
+      "g": "?",
+      "h": "Round of 16 5 Winner",
+      "a": "Round of 16 6 Winner",
+      "v": "SoFi Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-12",
+      "t": "04:00",
+      "g": "?",
+      "h": "Round of 16 3 Winner",
+      "a": "Round of 16 4 Winner",
+      "v": "Hard Rock Stadium",
+      "sc": "0-0",
+      "st": ""
+    },
+    {
+      "d": "2026-07-12",
+      "t": "08:00",
+      "g": "?",
+      "h": "Round of 16 7 Winner",
+      "a": "Round of 16 8 Winner",
+      "v": "GEHA Field at Arrowhead Stadium",
+      "sc": "0-0",
+      "st": ""
+    }
+  ]
+}
